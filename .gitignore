@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.next/
+out/
+.wrangler/
+.sites-runtime/
+.env*
+*.log
+.DS_Store
+next-env.d.ts
