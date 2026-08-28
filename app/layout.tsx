@@ -33,7 +33,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <nav aria-label="Informations légales">
               <Link href="/confidentialite">Politique de confidentialité</Link>
               <Link href="/conditions-utilisation">Conditions d’utilisation</Link>
-              <a href="mailto:vincentr4848@gmail.com">Contact</a>
+              <a href="mailto:contactsuividevis@gentleimmo.com">Contact</a>
             </nav>
           </div>
           <div className="shell footer-bottom"><span>Dernière mise à jour : 28 août 2026</span><span>Cas d’étude — entreprise fictive</span></div>

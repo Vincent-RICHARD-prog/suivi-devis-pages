@@ -62,7 +62,7 @@ export default function Home() {
       <section className="section shell demo-panel" aria-labelledby="cadre">
         <div><p className="eyebrow">Transparence</p><h2 id="cadre">Un cas d’étude, pas une entreprise réelle</h2></div>
         <div className="demo-copy">
-          <p>Bernard Maurin et la Menuiserie Maurin sont des identités fictives utilisées pour présenter un scénario professionnel cohérent. Le responsable réel du démonstrateur est Vincent Richard.</p>
+          <p>Toutes les personnes physiques et morales citées dans l’application sont des identités fictives utilisées pour mettre en scène un cas d’usage. Elles ne constituent ni une personne cliente, ni une entreprise éditrice, ni une entité juridique réelle.</p>
           <p>Ce site d’information est hébergé séparément de l’application. Il décrit son fonctionnement, ses règles d’utilisation et le traitement des données de manière publique.</p>
         </div>
       </section>
