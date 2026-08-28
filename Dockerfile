@@ -2,7 +2,7 @@ FROM node:22-bookworm-slim AS build
 
 WORKDIR /app
 COPY . .
-RUN npm ci --ignore-scripts && npm run build
+RUN chmod +x scripts/*.sh && npm ci --ignore-scripts && npm run build
 
 FROM node:22-alpine AS runtime
 
